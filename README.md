@@ -7,7 +7,10 @@ appcast for ParkShelf for Mac. The application source code is private.
 
 ## Download
 
-- **Latest release:** https://github.com/sathinator-afk/parkshelf-releases/releases/latest
+- **Latest release:** https://github.com/sathinator-afk/ParkShelf-Mac/releases/latest
+- **Direct DMG download:** https://github.com/sathinator-afk/ParkShelf-Mac/releases/latest/download/ParkShelf.dmg
+
+Requires macOS 14.0 Sonoma or later (Universal: Apple Silicon & Intel). Developer ID signed & Apple-notarized.
 
 ## Website
 
